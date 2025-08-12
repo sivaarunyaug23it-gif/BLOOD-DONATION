@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact – BloodLine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="logo">🩸 BloodLine</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="contact-section">
+  <h2>Book a Blood Donation Appointment</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <select id="bloodGroup" required>
+      <option value="">Select Blood Group</option>
+      <option>A+</option><option>A-</option>
+      <option>B+</option><option>B-</option>
+      <option>O+</option><option>O-</option>
+      <option>AB+</option><option>AB-</option>
+    </select>
+    <input type="date" id="date" required>
+    <textarea id="message" placeholder="Your Message"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+
+  <!-- Thank You Message -->
+  <div id="thankYouMessage" style="display:none;">
+    <h3>❤️ Thank you for your willingness to save lives!</h3>
+  </div>
+
+  <!-- Embedded Map -->
+  <div class="map">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.135304690903!2d-122.41941508468115!3d37.774929779759954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c8e4ab7ab%3A0x7e4a1b68a4f6c52!2sBlood%20Donation%20Center!5e0!3m2!1sen!2sus!4v1600000000000"
+      width="100%" height="250" frameborder="0" allowfullscreen></iframe>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
